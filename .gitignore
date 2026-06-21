@@ -39,6 +39,7 @@ Thumbs.db
 *.~df
 *.~pa
 *.dsk
+*.dsv
 __history/*.*
 reference/*.*
 *.stat

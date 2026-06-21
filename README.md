@@ -1,5 +1,5 @@
 # selection_color_demo
-Example code demostrating how to get a ListView selection text to match that of a ListBox
+Example code demonstrating how to get a ListView selection text to match that of a ListBox
  
 
   Written by **Ian Barker**
